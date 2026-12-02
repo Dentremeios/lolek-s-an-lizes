@@ -4,190 +4,156 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-
-  <title>LOLEK ANÁLIZES | Revista Digital</title>
-
-  <meta
-    name="description"
-    content="LOLEK ANÁLIZES — Revista digital independente dedicada à arte, cultura, fotografia e pensamento contemporâneo."
-  >
-
-  <meta name="theme-color" content="#f5f1e9">
-
+  <meta name="description" content="Uma revista independente dedicada à arte, cultura e pensamento contemporâneo.">
+  <title>Nome da Revista — Arte e Cultura</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-
-  <link
-    href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&display=swap"
-    rel="stylesheet"
-  >
-
-  <link rel="stylesheet" href="./style.css">
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-  <!-- CABEÇALHO -->
   <header class="header">
-    <a href="#inicio" class="logo" aria-label="LOLEK ANÁLIZES - Início">
-      LOLEK <span>ANÁLIZES</span>
-    </a>
+    <a class="logo" href="index.html">NOME<span>.</span></a>
 
-    <nav class="navigation" aria-label="Menu principal">
-      <a href="#inicio">INÍCIO</a>
-      <a href="#publicacoes">PUBLICAÇÕES</a>
-      <a href="#arquivo">ARQUIVO</a>
-      <a href="#sobre">SOBRE</a>
+    <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false">
+      <span></span><span></span>
+    </button>
+
+    <nav class="navigation">
+      <a href="index.html">Início</a>
+      <a href="edicao-atual.html">Edição atual</a>
+
+      <div class="nav-dropdown">
+        <button class="dropdown-toggle" aria-expanded="false">
+          Explore <span>⌄</span>
+        </button>
+        <div class="dropdown-menu">
+          <a href="explore.html">Todos os artigos</a>
+          <a href="artistas.html">Artistas e criadores</a>
+          <a href="analises.html">Análises de arte</a>
+          <a href="vozes.html">Vozes convidadas</a>
+        </div>
+      </div>
+
+      <a href="arquivo.html">Edições</a>
+      <a href="sobre.html">Sobre</a>
+      <a href="contato.html">Contato</a>
+      <a class="participate-link" href="participe.html">Participe ↗</a>
     </nav>
   </header>
 
   <main>
-
-    <!-- DESTAQUE PRINCIPAL -->
-    <section class="hero" id="inicio">
-
-      <div class="hero-content">
-        <p class="eyebrow">REVISTA DIGITAL INDEPENDENTE</p>
-
-        <h1>
-          Arte, cultura<br>
-          e novas perspectivas.
-        </h1>
-
-        <p class="hero-description">
-          Um espaço dedicado à expressão artística,
-          à fotografia, à cultura e às ideias contemporâneas.
+    <section class="hero">
+      <div class="hero-copy">
+        <span class="eyebrow">REVISTA INDEPENDENTE · ARTE E CULTURA</span>
+        <h1>Um olhar além<br>do <em>óbvio.</em></h1>
+        <p>
+          Um espaço dedicado à arte, às ideias e às pessoas
+          que transformam a maneira como enxergamos o mundo.
         </p>
-
-        <a href="#publicacoes" class="button">
-          EXPLORAR PUBLICAÇÕES
+        <a href="edicao-atual.html" class="text-link">
+          Conheça a edição atual <span>↗</span>
         </a>
       </div>
 
-      <div class="hero-cover" id="capa-destaque">
-        <div class="cover-placeholder">
-          <span>LOLEK</span>
-          <strong>ANÁLIZES</strong>
-          <small>EDIÇÃO EM DESTAQUE</small>
+      <a href="edicao-atual.html" class="cover-feature">
+        <img
+          src="imagens/capa-janeiro-2027.jpg"
+          alt="Capa da edição de janeiro de 2027"
+        >
+        <div class="cover-caption">
+          <span>EDIÇÃO Nº 01</span>
+          <span>JANEIRO · 2027 ↗</span>
         </div>
-      </div>
-
-    </section>
-
-    <!-- PUBLICAÇÕES -->
-    <section class="publications" id="publicacoes">
-
-      <div class="section-heading">
-        <p class="eyebrow">NOSSO UNIVERSO EDITORIAL</p>
-        <h2>Publicações</h2>
-        <p>Descubra nossas edições e projetos editoriais.</p>
-      </div>
-
-      <div
-        class="publication-grid"
-        id="lista-publicacoes"
-        aria-live="polite"
-      >
-        <p>Carregando publicações...</p>
-      </div>
-
-    </section>
-
-    <!-- ARQUIVO -->
-    <section class="archive" id="arquivo">
-
-      <p class="eyebrow">MEMÓRIA EDITORIAL</p>
-
-      <h2>Arquivo</h2>
-
-      <p>
-        Um acervo de ideias, imagens, histórias
-        e edições que fazem parte da nossa trajetória.
-      </p>
-
-      <a href="#publicacoes" class="text-link">
-        EXPLORAR EDIÇÕES →
       </a>
-
     </section>
 
-    <!-- SOBRE -->
-    
-  
-<section class="about" id="sobre">
-  <article class="editorial">
+    <section class="intro">
+      <span class="eyebrow">NOSSA PROPOSTA</span>
+      <p>
+        A arte não termina na obra. Ela continua nas conversas,
+        nas interpretações e nas novas perspectivas que provoca.
+      </p>
+    </section>
 
-    <p class="eyebrow">ENSAIO · REFLEXÃO · CULTURA</p>
+    <section class="section editorial-section">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">LEITURAS E DESCOBERTAS</span>
+          <h2>Explore.</h2>
+        </div>
+        <a href="explore.html" class="text-link">Ver todos os artigos ↗</a>
+      </div>
 
-    <h2>O exercício de enxergar</h2>
+      <div class="article-grid">
+        <article class="article-card">
+          <a href="artigo-warhol.html" class="article-image">
+            <img src="imagens/andy-warhol.jpg" alt="Arte e universo de Andy Warhol">
+          </a>
+          <span class="article-category">ARTISTAS · ARTE POP</span>
+          <h3><a href="artigo-warhol.html">Andy Warhol e a arte de transformar o cotidiano</a></h3>
+          <p>Uma reflexão sobre imagem, consumo, fama e cultura visual.</p>
+          <a href="artigo-warhol.html" class="read-link">Ler artigo ↗</a>
+        </article>
 
-    <p class="editorial-intro">
-      <strong>
-        A realidade não se limita àquilo que os olhos alcançam.
-        Há estruturas, discursos, símbolos e contradições que
-        atravessam a vida social, mas que permanecem ocultos sob
-        a aparente normalidade do cotidiano. É preciso aprender
-        a enxergar.
-      </strong>
-    </p>
+        <article class="article-card">
+          <a href="explore.html" class="article-image image-placeholder">
+            <span>OLHAR CONTEMPORÂNEO</span>
+          </a>
+          <span class="article-category">REFLEXÕES</span>
+          <h3><a href="explore.html">O que faz uma obra de arte permanecer?</a></h3>
+          <p>Sobre memória, interpretação e o tempo na experiência artística.</p>
+          <a href="explore.html" class="read-link">Ler artigo ↗</a>
+        </article>
 
-    <div class="editorial-body">
+        <article class="article-card">
+          <a href="explore.html" class="article-image image-placeholder second">
+            <span>PROCESSOS CRIATIVOS</span>
+          </a>
+          <span class="article-category">CRIATIVIDADE</span>
+          <h3><a href="explore.html">Por trás da criação: ideias em movimento</a></h3>
+          <p>Conheça processos, referências e caminhos de criação.</p>
+          <a href="explore.html" class="read-link">Ler artigo ↗</a>
+        </article>
+      </div>
+    </section>
 
-      <p>Olhar é um gesto espontâneo; compreender é um exercício de consciência.</p>
+    <section class="current-edition">
+      <div class="edition-text">
+        <span class="eyebrow">JANEIRO DE 2027 · Nº 01</span>
+        <h2>A primeira<br>edição começa<br><em>aqui.</em></h2>
+        <p>
+          Uma edição dedicada a explorar a arte, a imagem
+          e os movimentos que atravessam a cultura.
+        </p>
+        <a href="edicao-atual.html" class="button-dark">Abrir revista ↗</a>
+      </div>
+      <div class="edition-image">
+        <img src="imagens/capa-janeiro-2027.jpg" alt="Revista de janeiro de 2027">
+      </div>
+    </section>
 
-      <p>Entre essas duas experiências existe um território vasto, constituído por interpretações, valores, memórias e relações de poder que moldam nossa percepção do mundo. Habituamo-nos a determinadas formas de existência, assimilamos discursos, reproduzimos comportamentos e, muitas vezes, deixamos de questionar as condições históricas e sociais que os tornaram possíveis.</p>
-
-      <p>É nesse território que a arte encontra uma de suas dimensões mais significativas: a capacidade de deslocar o olhar.</p>
-
-      <p>Mais do que representar a realidade, a criação artística pode interrogá-la, revelar suas ambiguidades e expor aquilo que a aparente familiaridade dos acontecimentos nos impede de perceber. A palavra, quando atravessada pelo pensamento, deixa de ser apenas comunicação e passa a constituir uma forma de investigação.</p>
-
-      <p>Esta publicação nasce do interesse por esse exercício. Um espaço dedicado à reflexão sobre a sociedade, a cultura, a existência humana e os fenômenos que compõem nosso tempo. Um lugar onde a arte não se dissocia do pensamento, onde a filosofia encontra as experiências cotidianas e onde a crítica procura ultrapassar a superfície dos acontecimentos.</p>
-
-      <p>Não se trata de produzir respostas definitivas, mas de elaborar perguntas capazes de ampliar a compreensão. Afinal, uma sociedade também se revela naquilo que naturaliza, nos sentidos que atribui às coisas e nas questões que escolhe não formular.</p>
-
-      <p>Talvez a tarefa mais urgente do pensamento seja justamente interromper o automatismo do olhar. Reconhecer que aquilo que nos parece evidente também possui uma história, que aquilo que consideramos natural pode ser uma construção e que compreender o mundo exige disposição para rever nossas próprias lentes.</p>
-
-    </div>
-
-    <p class="editorial-conclusion">
-      <strong>
-        Porque a realidade não precisa apenas ser observada.
-        Precisa ser interpretada.
-      </strong>
-    </p>
-
-    <p class="editorial-signature">
-      E a arte pode ser uma das lentes através das quais
-      aprendemos a fazê-lo.
-    </p>
-
-  </article>
-</section>
-
-
+    <section class="participate-section">
+      <span class="eyebrow">IDEIAS TAMBÉM CONSTROEM ESTE ESPAÇO</span>
+      <h2>Compartilhe<br>seu <em>olhar.</em></h2>
+      <p>
+        Tem uma ideia, pesquisa ou texto sobre arte e cultura?
+        Queremos conhecer novas perspectivas.
+      </p>
+      <a href="participe.html" class="button-light">Conheça o espaço de participação ↗</a>
+    </section>
   </main>
 
-  <!-- RODAPÉ -->
   <footer class="footer">
-
-    <a href="#inicio" class="logo">
-      LOLEK <span>ANÁLIZES</span>
-    </a>
-
-    <p>ARTE · CULTURA · PENSAMENTO</p>
-
-    <div class="barcode" aria-label="Código visual editorial">
-      |||| || |||| | ||| || ||||
+    <a class="logo footer-logo" href="index.html">NOME<span>.</span></a>
+    <p>Uma publicação independente sobre arte, cultura e pensamento.</p>
+    <div class="footer-bottom">
+      <span>© 2027 · Todos os direitos reservados</span>
+      <a href="contato.html">Entre em contato ↗</a>
     </div>
-
-    <small>
-      © 2026 LOLEK ANÁLIZES.
-      TODOS OS DIREITOS RESERVADOS.
-    </small>
-
   </footer>
 
-  <script src="./script.js" defer></script>
-
+  <script src="script.js"></script>
 </body>
 </html>
